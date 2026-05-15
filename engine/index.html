@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Interactive Book Engine</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body class="libraryMode compact dark">
+    <div class="modeDock" aria-label="viewer controls">
+      <button id="viewBtn" type="button" title="Toggle reader view">VIEW</button>
+      <button id="compactBtn" type="button" title="Toggle dense text">DENSE</button>
+      <button id="themeBtn" type="button" title="Toggle theme">THEME</button>
+      <button id="restartBtn" type="button" title="Restart story">RST</button>
+    </div>
+
+    <main id="library" class="library" hidden>
+      <header class="libraryHeader">
+        <p>Interactive Book Library</p>
+        <h1>Books</h1>
+        <input id="bookSearch" type="search" placeholder="Search title, tag, id" autocomplete="off">
+      </header>
+      <section id="bookList" class="bookList" aria-label="book list"></section>
+    </main>
+
+    <main id="bookMenu" class="bookMenu" hidden>
+      <section class="menuPanel">
+        <a class="backLink" href="./">Library</a>
+        <img id="menuCover" class="menuCover" alt="">
+        <div class="menuText">
+          <p id="menuKind"></p>
+          <h1 id="menuTitle">Book</h1>
+          <p id="menuSubtitle"></p>
+          <p id="menuPoints" class="menuPoints"></p>
+        </div>
+        <div class="menuActions">
+          <button id="newRunBtn" type="button">New Run</button>
+          <button id="continueBtn" type="button">Continue</button>
+          <button id="shopBtn" type="button">Shop</button>
+        </div>
+        <section id="shopPanel" class="shopPanel" hidden>
+          <h2>Memory Shop</h2>
+          <div id="shopItems" class="shopItems"></div>
+        </section>
+      </section>
+    </main>
+
+    <main id="readerShell" class="shell" hidden>
+      <aside class="side">
+        <div class="cover">
+          <img id="sceneImage" alt="">
+        </div>
+        <div class="meta">
+          <p class="kicker" id="bookKind">Interactive Book</p>
+          <h1 id="bookTitle">Loading</h1>
+          <p id="bookSubtitle"></p>
+        </div>
+        <div class="stats" id="stats"></div>
+        <div class="tools">
+          <button id="sideRestartBtn" type="button">Restart</button>
+          <button id="sideCompactBtn" type="button">Dense</button>
+          <button id="sideThemeBtn" type="button">Theme</button>
+        </div>
+      </aside>
+
+      <section class="reader" aria-live="polite">
+        <header class="readerHeader">
+          <div>
+            <p id="pageInfo" class="pageInfo"></p>
+            <h2 id="sceneTitle"></h2>
+          </div>
+          <div id="statStrip" class="statStrip" aria-label="character stats"></div>
+          <div class="progress">
+            <div id="progressBar"></div>
+          </div>
+        </header>
+        <article id="text" class="text"></article>
+        <nav id="choices" class="choices" aria-label="choices"></nav>
+      </section>
+    </main>
+
+    <script src="../books/library.js"></script>
+    <script src="parser.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,6 @@
+body:not(.stealth) {
+  --bg: #f4f1ea;
+  --panel: #fffdf8;
+  --accent: #2f6f73;
+  --accent-2: #8a4d5d;
+}

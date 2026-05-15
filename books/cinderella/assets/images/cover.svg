@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000">
+  <rect width="800" height="1000" fill="#e9d8b8"/>
+  <rect y="610" width="800" height="390" fill="#4f6f70"/>
+  <circle cx="620" cy="170" r="95" fill="#fff6ce"/>
+  <path d="M120 600 C230 390 340 360 430 600 Z" fill="#8a4d5d"/>
+  <path d="M330 590 C390 390 520 350 650 610 Z" fill="#2f6f73"/>
+  <path d="M0 760 C190 690 360 720 800 650 L800 1000 L0 1000 Z" fill="#253f42"/>
+  <text x="80" y="145" font-family="serif" font-size="76" fill="#24211d">Cinderella</text>
+  <text x="84" y="215" font-family="sans-serif" font-size="34" fill="#5f5141">interactive book sample</text>
+</svg>
